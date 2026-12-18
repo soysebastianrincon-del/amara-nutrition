@@ -65,7 +65,7 @@ p+p{margin-top:1em}
 .nav .btn{min-height:44px;padding:0 20px;margin-left:10px}
 .menu-btn{display:none;width:48px;height:48px;border:0;background:transparent;border-radius:999px;cursor:pointer;color:var(--morado);align-items:center;justify-content:center}
 .menu-btn svg{width:26px;height:26px}
-@media (max-width:900px){
+@media (max-width:1080px){
   .nav{display:none}
   .menu-btn{display:inline-flex}
 }
@@ -464,3 +464,11 @@ input,textarea,select{font-size:16px}
   body.has-cookie .mbar{display:none}
 }
 @media (prefers-reduced-motion:reduce){.mbar{transition:none}.btn:active{transform:none}}
+
+.cond .how{margin-top:24px;font-size:1.125rem}
+.cond .how+p{margin-top:8px}
+.cond .rel{margin-top:20px;font-size:.95rem;color:var(--gris-2)}
+.cond .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cond .meta .chip{text-decoration:none;color:var(--morado)}
+.cond{scroll-margin-top:var(--header)}
+ol.goals{counter-reset:g}
