@@ -95,6 +95,19 @@
   var choice = getChoice();
   if (choice === "si") loadGA(); else if (choice !== "no") showBanner();
 
+  /* Barra fija de WhatsApp en celular: aparece cuando el botón principal sale de pantalla */
+  var mbar = document.getElementById("mbar");
+  var firstCta = document.querySelector(".hero .btn-p, .phero .btn-p");
+  if (mbar) {
+    if (firstCta && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (en) {
+        mbar.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+      }).observe(firstCta);
+    } else {
+      mbar.classList.add("show");
+    }
+  }
+
   /* Eventos: clics en WhatsApp */
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a[href*='wa.me']");
