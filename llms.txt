@@ -1,0 +1,19 @@
+# Amara Nutrition
+
+> Centro de nutrición y salud metabólica en Bogotá, Colombia. Nutrición clínica, medicina del deporte y psicología en un solo equipo. Atención presencial en Ciudad Salitre (Torre Central Davivienda, consultorio 322) y virtual en toda Colombia. Contacto: WhatsApp +57 312 493 1844, direccion@amaranutritioncol.com.
+
+Amara no ofrece medicina estética, tratamientos reductores, cirugías, urgencias ni venta de medicamentos sin prescripción médica. Atiende solo a mayores de 18 años. Los precios se informan en una llamada informativa.
+
+## Servicios
+- [Amara Start](https://amaranutritioncol.com/servicios/amara-start/): Tu primera mirada integral: tres valoraciones con el equipo para entender tu punto de partida. (Programa de lanzamiento; para: quiero empezar)
+- [Amara 90 Integral](https://amaranutritioncol.com/servicios/amara-90-integral/): Programa multidisciplinario de 90 días con valoraciones, controles y plan personalizado. (3 meses; para: quiero mejorar mi salud metabólica)
+- [Amara 180 Integral](https://amaranutritioncol.com/servicios/amara-180-integral/): Seis meses para consolidar hábitos, con más tiempo de seguimiento del equipo. (6 meses; para: quiero mejorar mi salud metabólica)
+- [Amara 90 GLP-1](https://amaranutritioncol.com/servicios/amara-90-glp-1/): Acompañamiento nutricional y médico de 90 días para personas en tratamiento con GLP-1. (3 meses; para: estoy en tratamiento con glp-1)
+- [Amara 180 GLP-1](https://amaranutritioncol.com/servicios/amara-180-glp-1/): Seis meses de acompañamiento durante el tratamiento con GLP-1, con foco en hábitos que se mantengan. (6 meses; para: estoy en tratamiento con glp-1)
+- [Amara GLP-1 Balance](https://amaranutritioncol.com/servicios/amara-glp-1-balance/): Seguimiento, nutrición personalizada y apoyo emocional durante cuatro meses. (4 meses; para: estoy en tratamiento con glp-1)
+- [Amara Bariátric](https://amaranutritioncol.com/servicios/amara-bariatric/): Acompañamiento nutricional para quienes se preparan para una cirugía bariátrica y para quienes ya fueron intervenidos. (Antes y después de la cirugía; para: me voy a operar o ya me operé)
+
+## Páginas
+- [Cómo funciona](https://amaranutritioncol.com/como-funciona/): proceso paso a paso
+- [Equipo](https://amaranutritioncol.com/equipo/): Paula Cristancho (directora clínica, nutricionista dietista, máster en Obesidad y Trastornos de la Conducta Alimentaria), Ana Sandoval (nutricionista), Dr. Daniel Franco (médico deportólogo), Luis Jiménez (psicólogo)
+- [Contacto](https://amaranutritioncol.com/contacto/)
