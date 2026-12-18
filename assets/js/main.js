@@ -36,6 +36,21 @@
     mnav.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
   }
 
+  /* Desplegable de Servicios (escritorio) */
+  document.querySelectorAll(".dd").forEach(function (dd) {
+    var btn = dd.querySelector(".ddb");
+    var t;
+    function set(open) { dd.classList.toggle("open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+    btn.addEventListener("click", function () { set(!dd.classList.contains("open")); });
+    if (window.matchMedia("(hover: hover)").matches) {
+      dd.addEventListener("mouseenter", function () { clearTimeout(t); set(true); });
+      dd.addEventListener("mouseleave", function () { t = setTimeout(function () { set(false); }, 180); });
+    }
+    dd.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); btn.focus(); } });
+    dd.addEventListener("focusout", function (e) { if (!dd.contains(e.relatedTarget)) set(false); });
+    document.addEventListener("click", function (e) { if (!dd.contains(e.target)) set(false); });
+  });
+
   /* Cookies y Google Analytics (solo carga tras "Aceptar") */
   var ck = document.getElementById("ck");
   function getChoice() { try { return localStorage.getItem(CK_KEY); } catch (e) { return null; } }
