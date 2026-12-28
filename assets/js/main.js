@@ -97,7 +97,7 @@
 
   /* Barra fija de WhatsApp en celular: aparece cuando el botón principal sale de pantalla */
   var mbar = document.getElementById("mbar");
-  var firstCta = document.querySelector(".hero .btn-p, .phero .btn-p");
+  var firstCta = document.querySelector(".hero .btn-p, .hero2 .btn-p, .phero .btn-p");
   if (mbar) {
     if (firstCta && "IntersectionObserver" in window) {
       new IntersectionObserver(function (en) {
