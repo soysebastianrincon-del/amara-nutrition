@@ -642,3 +642,43 @@ ol.goals{counter-reset:g}
 .fd-img img,.team .m-img img,.fd-big img{height:auto}
 
 @media (max-width:760px){.dgrid .dl{display:inline-flex;align-items:center;min-height:44px}.fdot{flex:none}}
+.modes3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.mode3{background:#fff;border-radius:24px;padding:24px;box-shadow:var(--sh)}
+.m3d{font-weight:500;color:var(--morado);font-size:.95rem}
+.mode3 h3{margin-top:4px;font-size:1.3rem}
+.mode3 ul{list-style:none;margin:14px 0 0;padding:0}
+.mode3 li{display:flex;gap:10px;padding:6px 0;align-items:flex-start}
+.mode3 li svg{flex:none;width:20px;height:20px;color:var(--morado);margin-top:2px}
+@media (max-width:860px){.modes3{grid-template-columns:1fr}}
+/* Contacto, redes y llamados a la acción */
+.btn-ow{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+@media (hover:hover) and (pointer:fine){.btn-ow:hover{background:#fff;color:var(--morado)}}
+.btn svg{width:18px;height:18px;flex:none}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid currentColor;color:inherit;text-decoration:none}
+.soc a svg{width:20px;height:20px}
+.soc-ftr a{color:#fff;border-color:rgba(255,255,255,.4)}
+.soc-cta{display:inline-flex;margin:0 0 0 8px;vertical-align:middle;gap:8px}
+.soc-cta a{width:40px;height:40px;color:#fff;border-color:rgba(255,255,255,.5)}
+.soc-lg a{color:var(--morado);border-color:var(--lila)}
+.cta-alt{margin-top:20px;font-size:1rem;color:#EFE9F7;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.cta-alt>a{color:#fff;font-weight:500}
+.helpband{background:var(--beige);padding:clamp(36px,5vw,56px) 0}
+.hb{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap}
+.hb-t{font-size:clamp(1.5rem,2.6vw,2rem)}
+.hb p{margin-top:8px;color:var(--gris-2);max-width:52ch}
+.hb .actions{margin-top:0}
+.mcontact{margin:24px 0 20px;padding:18px;border-radius:20px;background:var(--lavanda)}
+.mcontact .mq{border:0;padding:0;margin:0 0 6px}
+.mcontact .mc{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--morado);font-weight:500;text-decoration:none}
+.mcontact .mc svg{width:20px;height:20px}
+.mcontact .soc{margin-top:8px}
+.mcontact .soc a{color:var(--morado);border-color:var(--lila);background:#fff}
+.mbar-i{flex:0 0 50px!important;padding:0!important;background:#fff}
+.mbar-i svg{width:20px;height:20px}
+.fqs{scroll-margin-top:var(--header)}
+@media (max-width:760px){
+  .hb .actions{flex-direction:column;align-items:stretch;width:100%}
+  .hb .actions .btn{width:100%}
+  .phero .actions .btn{width:100%}
+}
